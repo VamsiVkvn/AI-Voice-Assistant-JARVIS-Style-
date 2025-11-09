@@ -1,0 +1,17 @@
+{
+  "chrome": {
+    "Windows": "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe",
+    "Darwin": "/Applications/Google Chrome.app",
+    "Linux": "google-chrome"
+  },
+  "vscode": {
+    "Windows": "C:\\\\Users\\\\%USERNAME%\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe",
+    "Darwin": "/Applications/Visual Studio Code.app",
+    "Linux": "code"
+  },
+  "notepad": {
+    "Windows": "notepad.exe",
+    "Darwin": "TextEdit",
+    "Linux": "gedit"
+  }
+}
